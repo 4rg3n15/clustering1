@@ -1,6 +1,0 @@
-Paso,Detalle,Registros
-Carga inicial,Archivo original,1212
-Duplicados exactos,Filas idénticas eliminadas,1201
-CustomerID repetido,Se conserva el primer registro,1200
-Valores inválidos,"Gasto ≤ 0, recencia < 0 o > antigüedad, ticket atípico",1196
-Nulos imputados,Satisfacción: 48 (mediana) · Canal: 18 ('No registrado'),1196
