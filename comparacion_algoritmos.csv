@@ -1,4 +1,0 @@
-Algoritmo,Silueta (↑),Calinski-Harabasz (↑),Davies-Bouldin (↓),Tamaños
-K-Means,0.491,1675.607,0.675,371 / 303 / 298 / 224
-Jerárquico (Ward),0.478,1565.453,0.694,399 / 301 / 292 / 204
-Mezcla Gaussiana,0.482,1592.18,0.68,370 / 305 / 299 / 222
